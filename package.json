@@ -1,9 +1,9 @@
 {
-  "name": "permission-checker-v2",
-  "version": "2.0.0",
-  "description": "Permission Checker V2 - Simple Permission Test",
+  "name": "webcam-audio-validator",
+  "version": "2.1.0",
+  "description": "Webcam Audio Validator - Professional Media Testing Suite",
   "main": "dist-electron/electron/main.js",
-  "author": "Testing",
+  "author": "TechVision Labs",
   "license": "MIT",
   "private": true,
   "scripts": {
@@ -32,8 +32,8 @@
     "wait-on": "^7.0.0"
   },
   "build": {
-    "appId": "com.permissionchecker.v2",
-    "productName": "Permission Checker V2",
+    "appId": "com.techvisionlabs.webcam-validator",
+    "productName": "Webcam Audio Validator",
     "directories": {
       "output": "dist-electron"
     },
@@ -44,12 +44,18 @@
     ],
     "mac": {
       "category": "public.app-category.utilities",
+      "bundleVersion": "2.1.0",
       "target": [
         {
           "target": "dmg",
           "arch": ["x64", "arm64"]
         }
-      ]
+      ],
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist"
+    },
+    "dmg": {
+      "title": "WebcamAudioValidator"
     }
   }
 }

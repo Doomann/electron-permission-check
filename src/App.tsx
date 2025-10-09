@@ -170,7 +170,7 @@ const App: React.FC = () => {
       fontFamily: 'Arial, sans-serif' 
     }}>
       <h1 style={{ textAlign: 'center', marginBottom: '30px' }}>
-        Camera & Microphone Test
+        Webcam Audio Validator
       </h1>
       
       {/* Permission Status */}

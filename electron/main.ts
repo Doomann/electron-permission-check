@@ -24,7 +24,7 @@ const createWindow = async () => {
     height: HEIGHT,
     minWidth: WIDTH,
     minHeight: HEIGHT,
-    icon: getAssetPath('images/favicon.ico'),
+    title: 'Webcam Audio Validator',
     webPreferences: {
       nodeIntegration: false,
       sandbox: true,
@@ -48,8 +48,8 @@ const createWindow = async () => {
 
     // Check system permissions after the page loads
     console.log('Page loaded, checking system permissions...');
-    checkMicrophonePermission();
-    checkCameraPermission();
+    // checkMicrophonePermission();
+    // checkCameraPermission();
 
     const webContentsSession = mainWindow.webContents.session;
     setupSecurity(webContentsSession, appUrl);
@@ -83,7 +83,7 @@ if (!gotTheLock) {
 
   app.on('before-quit', () => stopLocalServer());
 
-  app.setName('Permission Checker V2');
+  app.setName('Webcam Audio Validator');
 
   app
     .whenReady()
