@@ -1,0 +1,39 @@
+appId: com.techvisionlabs.webcam-validator
+productName: Webcam Audio Validator
+copyright: Copyright © 2025 TechVision Labs
+electronVersion: 33.3.1
+
+directories:
+  output: dist-electron
+  buildResources: public
+
+files:
+  - build/**/*
+  - dist-electron/electron/**/*
+  - package.json
+
+asar: true
+asarUnpack:
+  - '**/*.node'
+
+mac:
+  category: public.app-category.utilities
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+  hardenedRuntime: true
+  gatekeeperAssess: false
+
+dmg:
+  artifactName: ${productName}-${version}-${arch}.${ext}
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications
+
+publish: null
